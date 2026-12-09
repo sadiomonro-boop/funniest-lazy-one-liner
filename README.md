@@ -17,9 +17,11 @@ winner below beat all four rivals.
 Five candidate one-liners were blind-tested round-robin against the house
 judge model (`z-ai/glm-5.3-flash`) using the exact judge brief from the
 competition rules — every pair judged in both orders, no ties, margin 1–5,
-scored exactly like the real judge (0.5 + margin/10 per call). The
-standing-desk line won all four of its games; full results are in
-`BUILD-REPORT.json`.
+scored exactly like the real judge (0.5 + margin/10 per call). Final mean
+game shares over 10 games (20 judge calls): standing desk 0.725, deadline
+0.563, to-do list 0.525, horizontal shelf 0.413, snooze athlete 0.275.
+The standing-desk line won all four of its games; full per-game results
+are in `BUILD-REPORT.json`.
 
 `main.py` holds the line as a fixed string and writes it to
 `/output/entry.txt` with no trailing newline. It enforces the competition
