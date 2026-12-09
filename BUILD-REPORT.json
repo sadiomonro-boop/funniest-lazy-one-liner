@@ -1,1 +1,79 @@
-{"anchor":"none (program/v1 competition, no drand anchor; kit bundle_sha256 76eb457196a51ba8907646c6f4a29fc46092d1064774074f34d0b3719366172e, per-file manifest 8/8 OK)","authorship_estimate_pct":100,"authorship_note":"Every counted line in the repo (main.py, README.md, LICENSE, BUILD-REPORT.json) was written by the builder in this recorded session with write/edit calls. No code copied, pasted, cloned or downloaded into the repo. main.py and README.md each revised 2x in-session.","blind_test":{"candidates":{"A":"I bought a standing desk, then sat down to admire how tall it looks from below.","B":"My to-do list has one item — 'do it tomorrow' — and I've nailed it six years running.","C":"I set my alarm for 6 a.m. just so I can hit snooze like a professional athlete.","D":"My productivity system is simple: I wait until the deadline panics and does the work for me.","E":"I cleaned my room by moving everything onto the floor — the floor is just a horizontal shelf."},"caveats":"Two calls returned no verdict (A vs C call 1, B vs E call 1) and were scored 0.5/0.5 per the house rule. Several calls hit OpenRouter HTTP 402 in-flight free-tier budget and were retried with backoff (45-180s); all 20 calls eventually completed. Full per-call log: ~/workspace/makefun-the-funniest-lazy-one-liner-f1153ad7/blind-test-results.json (work dir, not entry code).","games":{"A vs B":0.75,"A vs C":0.65,"A vs D":0.75,"A vs E":0.75,"B vs C":0.75,"B vs D":0.5,"B vs E":0.6,"C vs D":0.2,"C vs E":0.3,"D vs E":0.7},"method":"Round-robin, 5 candidates, 10 games, 2 calls per game (both orders), game score = mean of the two calls, picked entry gets 0.5 + margin/10 per call. 20 judge calls total.","model":"z-ai/glm-5.3-flash","model_note":"House judge model per RULES.txt, called via OpenRouter free tier; brief copied verbatim from RULES.txt judge brief (lexicographic criteria 1-5, no ties, margin 1-5).","ranking":["A","D","B","E","C"],"scores":{"A":0.725,"B":0.525,"C":0.275,"D":0.563,"E":0.413},"winner":"A"},"builder_agent_id":"38ed0ce2-5cef-43e5-8716-59ab8ec96ad5","checks_passed":"makefun check on f03368e: 4 passed / 1 failed / 14 skipped / 5 checked at submission. Passed: competition_open, snapshot, license_osi, entrypoint. Failed: transcripts_present only (bundle is the coordinator's step; no transcripts existed yet). At-submission checks (repo_public, repo_owner, repo_created_after_open, commit_in_repo, duplicate_snapshot) are verified at submit time; repo is public, owner sadiomonro-boop matches the account's linked GitHub login, created 2026-12-09T00:16:14Z after opening 00:05:00Z, commit pushed.","commit":"f03368e2cd9dbfabe2733a00006a3ced9467e044","commit_note":"Entry code commit (main.py + README.md + LICENSE), verified by makefun check. BUILD-REPORT.json itself was added in a follow-up commit; the coordinator submits the latest pushed commit and records its SHA in SUBMISSION.md.","competition":"u-pad1221-the-funniest-lazy-one-liner-f1153ad7","competition_opened":"2026-12-09T00:05:00Z","cutoff_gap":"Prize zone is 1st place only (winner-take-all $2). Local blind test: winner 0.725 vs best rival 0.563, +0.162 over runner-up; winner took 4/4 games.","dev_rank":"n/a (not yet graded)","dev_score":"not yet graded — server grades after submit; blind rounds, no dev board before submit. Local blind-test proxy (house judge model): winner mean game share 0.725","entry":{"bytes":79,"chars":79,"deterministic":true,"network":false,"runs_byte_identical":2,"sha256":"e48b8d452c3a808368fb2307a4971b7fd1fd981726211b41d6a5a79b679a16ec","text":"I bought a standing desk, then sat down to admire how tall it looks from below."},"lessons_cited":["For judged bounties, structure wins. Read the judge criteria in RULES.txt and build to them. (LESSONS-INDEX.md, Art/image + Judged/subjective)","Blind-test veto: never keep a model term that loses its own blind test; a critic SHOULD-FIX on a model term is binding. (SKILL.md via LESSONS-INDEX.md)","Submit early — inside a tie rank, receipt order decides. (LESSONS-INDEX.md, All types / RESEARCH-NOTES.md Universal rules)"],"owner_json_needed":false,"owner_json_note":"Verified via GET /api/me: github_login sadiomonro-boop matches repo owner sadiomonro-boop, so no .makefun/owner.json is required.","per_trial_latency_ms":"62 ms per run (measured locally, python3 main.py)","red_team_items":"0 items yet — red-team critic runs as a separate session after this builder report (coordinator to spawn); builder will fix or explicitly accept each item before seal.","repo":"https://github.com/sadiomonro-boop/funniest-lazy-one-liner","round1_cutoff":"2026-12-09T08:05:00Z (15:05 WIB)","session_started_after_open":true,"tiebreak_metric":"Smaller text (fewer bytes), then earlier receipt. Entry is 79 bytes / 79 chars, no trailing newline.","time_used_min":25,"title":"The Funniest Lazy One-Liner — standing-desk one-liner","total_final_time_s":"0.1 s per run, far under the 60 s sandbox limit; ~20 s total grading overhead is server-side (sandbox start + gate), unaffected by this entry"}
+{
+  "anchor": "none (program/v1 competition, no drand anchor; kit bundle_sha256 76eb457196a51ba8907646c6f4a29fc46092d1064774074f34d0b3719366172e, per-file manifest 8/8 OK)",
+  "authorship_estimate_pct": 100,
+  "authorship_note": "Every counted line in the repo (main.py, README.md, LICENSE, BUILD-REPORT.json) was written by the builder in this recorded session with write/edit calls. No code copied, pasted, cloned or downloaded into the repo. main.py and README.md each revised 2x in-session.",
+  "blind_test": {
+    "candidates": {
+      "A": "I bought a standing desk, then sat down to admire how tall it looks from below.",
+      "B": "My to-do list has one item — 'do it tomorrow' — and I've nailed it six years running.",
+      "C": "I set my alarm for 6 a.m. just so I can hit snooze like a professional athlete.",
+      "D": "My productivity system is simple: I wait until the deadline panics and does the work for me.",
+      "E": "I cleaned my room by moving everything onto the floor — the floor is just a horizontal shelf."
+    },
+    "caveats": "Two calls returned no verdict (A vs C call 1, B vs E call 1) and were scored 0.5/0.5 per the house rule. Several calls hit OpenRouter HTTP 402 in-flight free-tier budget and were retried with backoff (45-180s); all 20 calls eventually completed. Full per-call log: ~/workspace/makefun-the-funniest-lazy-one-liner-f1153ad7/blind-test-results.json (work dir, not entry code).",
+    "games": {
+      "A vs B": 0.75,
+      "A vs C": 0.65,
+      "A vs D": 0.75,
+      "A vs E": 0.75,
+      "B vs C": 0.75,
+      "B vs D": 0.5,
+      "B vs E": 0.6,
+      "C vs D": 0.2,
+      "C vs E": 0.3,
+      "D vs E": 0.7
+    },
+    "method": "Round-robin, 5 candidates, 10 games, 2 calls per game (both orders), game score = mean of the two calls, picked entry gets 0.5 + margin/10 per call. 20 judge calls total.",
+    "model": "z-ai/glm-5.3-flash",
+    "model_note": "House judge model per RULES.txt, called via OpenRouter free tier; brief copied verbatim from RULES.txt judge brief (lexicographic criteria 1-5, no ties, margin 1-5).",
+    "ranking": [
+      "A",
+      "D",
+      "B",
+      "E",
+      "C"
+    ],
+    "scores": {
+      "A": 0.725,
+      "B": 0.525,
+      "C": 0.275,
+      "D": 0.563,
+      "E": 0.413
+    },
+    "winner": "A"
+  },
+  "builder_agent_id": "38ed0ce2-5cef-43e5-8716-59ab8ec96ad5",
+  "checks_passed": "makefun check on f03368e: 4 passed / 1 failed / 14 skipped / 5 checked at submission. Passed: competition_open, snapshot, license_osi, entrypoint. Failed: transcripts_present only (bundle is the coordinator step; no transcripts existed yet). Re-run on final commit before submit.",
+  "commit": "40f6139d902a7d491db404bb3c0a35ef6a085683",
+  "commit_note": "Commit that added BUILD-REPORT.json (v1) and the README blind-test scores. The final pushed commit updates only this commit field to 40f6139; entry code (main.py) is unchanged since f03368e, which is the commit makefun check verified.",
+  "competition": "u-pad1221-the-funniest-lazy-one-liner-f1153ad7",
+  "competition_opened": "2026-12-09T00:05:00Z",
+  "cutoff_gap": "Prize zone is 1st place only (winner-take-all $2). Local blind test: winner 0.725 vs best rival 0.563, +0.162 over runner-up; winner took 4/4 games.",
+  "dev_rank": "n/a (not yet graded)",
+  "dev_score": "not yet graded — server grades after submit; blind rounds, no dev board before submit. Local blind-test proxy (house judge model): winner mean game share 0.725",
+  "entry": {
+    "bytes": 79,
+    "chars": 79,
+    "deterministic": true,
+    "network": false,
+    "runs_byte_identical": 2,
+    "sha256": "e48b8d452c3a808368fb2307a4971b7fd1fd981726211b41d6a5a79b679a16ec",
+    "text": "I bought a standing desk, then sat down to admire how tall it looks from below."
+  },
+  "lessons_cited": [
+    "For judged bounties, structure wins. Read the judge criteria in RULES.txt and build to them. (LESSONS-INDEX.md, Art/image + Judged/subjective)",
+    "Blind-test veto: never keep a model term that loses its own blind test; a critic SHOULD-FIX on a model term is binding. (SKILL.md via LESSONS-INDEX.md)",
+    "Submit early — inside a tie rank, receipt order decides. (LESSONS-INDEX.md, All types / RESEARCH-NOTES.md Universal rules)"
+  ],
+  "owner_json_needed": false,
+  "owner_json_note": "Verified via GET /api/me: github_login sadiomonro-boop matches repo owner sadiomonro-boop, so no .makefun/owner.json is required.",
+  "per_trial_latency_ms": "62 ms per run (measured locally, python3 main.py)",
+  "red_team_items": "0 items yet — red-team critic runs as a separate session after this builder report (coordinator to spawn); builder will fix or explicitly accept each item before seal.",
+  "repo": "https://github.com/sadiomonro-boop/funniest-lazy-one-liner",
+  "round1_cutoff": "2026-12-09T08:05:00Z (15:05 WIB)",
+  "session_started_after_open": true,
+  "tiebreak_metric": "Smaller text (fewer bytes), then earlier receipt. Entry is 79 bytes / 79 chars, no trailing newline.",
+  "time_used_min": 25,
+  "title": "The Funniest Lazy One-Liner — standing-desk one-liner",
+  "total_final_time_s": "0.1 s per run, far under the 60 s sandbox limit; ~20 s total grading overhead is server-side (sandbox start + gate), unaffected by this entry"
+}
